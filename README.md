@@ -1,4 +1,4 @@
-# Global-Movie-Financials-Relational-Data-Modeling-DAX-Analysis-Power-Pivot-
+# Global-Movie-Financials-End-to-End-Box-Office-P-L-Dashboard-Excel-Power-Pivot-DAX-
 # Global Cinema & Studio P&L Analysis (Bollywood vs. Hollywood)
 
 An end-to-end financial and relational data modeling project built in **Microsoft Excel** using **Power Query**, **Power Pivot**, and **DAX**. This analysis evaluates box office performance, studio profitability, return on investment (ROI), and IMDb audience reception across major Bollywood and Hollywood productions.
