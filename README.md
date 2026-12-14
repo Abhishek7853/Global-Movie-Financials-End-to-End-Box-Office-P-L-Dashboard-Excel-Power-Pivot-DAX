@@ -7,7 +7,7 @@ An end-to-end financial and relational data modeling project built in **Microsof
 
 ## Final Report Preview
 
-![Final Studio P&L Report](movies_All_Studio_P&L Final Report.png)
+![Final Studio P&L Report](movies_All_Studio_P&L%20Final%20Report.png)
 
 ---
 
