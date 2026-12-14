@@ -7,7 +7,7 @@ An end-to-end financial and relational data modeling project built in **Microsof
 
 ## Final Report Preview
 
-![Final Studio P&L Report](movies_All_Studio_P&L%20Final%20Report.png)
+[![Final Studio P&L Report](<movies_All_Studio_P&L Final Report.png>)](<movies_All_Studio_P&L Final Report.pdf>)
 
 ---
 
@@ -68,6 +68,6 @@ Custom **DAX** measures were created in Power Pivot to drive dynamic PivotTable 
 
 ```text
 ├── movies_power_pivot_Project.xlsx   # Complete Excel workbook with Data Model, DAX measures & PivotTables
-├── movies_All_Studio_P&L.pdf         # Exported Studio-wise P&L summary report
-├── final_report.png                  # Final Studio P&L report preview
+├── movies_All_Studio_P&L Final Report.pdf         # Exported Studio-wise P&L summary report
+├── movies_All_Studio_P&L Final Report.png                  # Final Studio P&L report preview
 └── README.md                         # Project documentation
